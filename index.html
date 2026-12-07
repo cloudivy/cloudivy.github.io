@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divya | Pipeline Engineer and AI Researcher</title>
+<meta name="description" content="Divya is a Manager in the Pipelines Division of Indian Oil Corporation Limited (IOCL) and a PhD scholar at BITS Pilani Hyderabad researching context drift in LLM-based multi-agent systems for industrial predictive maintenance.">
+<meta name="keywords" content="Divya, IOCL, Indian Oil pipelines, pipeline integrity, cathodic protection, SCADA, PIDWS, BITS Pilani Hyderabad, PhD, context drift, LLM multi-agent systems, predictive maintenance, Industrial IoT">
+<meta name="author" content="Divya">
+<link rel="canonical" href="https://cloudivy.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Divya | Pipeline Engineer and AI Researcher">
+<meta property="og:description" content="Pipeline integrity at IOCL and PhD research on keeping AI agents grounded in facts.">
+<meta property="og:url" content="https://cloudivy.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Divya","jobTitle":"Manager, Pipelines Division","worksFor":{"@type":"Organization","name":"Indian Oil Corporation Limited"},"affiliation":{"@type":"CollegeOrUniversity","name":"BITS Pilani, Hyderabad Campus"},"address":{"@type":"PostalAddress","addressLocality":"Noida","addressCountry":"IN"},"url":"https://cloudivy.github.io/","sameAs":["https://github.com/cloudivy"],"knowsAbout":["Pipeline integrity","Cathodic protection","SCADA","LLM multi-agent systems","Predictive maintenance"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+/* VOICE personal professional site, calm and exact
+   IDEA a pipeline survey map: route, stations, contours, a legend panel
+   PICTURE the pipeline route across mapped land, each station one area of her work, a spur to research
+   COLOUR land #fbfbf2, sea #bfe3ee, contour brown #a8551b, ink #13242e, route magenta #d6127e; night #0d1c24
+   TYPE Overpass 800 for headings, Overpass for text
+   LAYOUT map full bleed with the name in a legend panel at left; on phone: title, map, then sections */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e8efe9);--soft:light-dark(#4a5a63,#a9b9bf);--sea:light-dark(#bfe3ee,#173f4e);--con:light-dark(#a8551b,#c7834a);--rt:light-dark(#d6127e,#ff4fa8);--panel:light-dark(#fffffa,#12262f);--line:light-dark(#d9d6c6,#284450)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:20px;line-height:1.2}
+p{margin:0 0 12px}
+a{color:var(--rt)}
+a:focus-visible{outline:3px solid var(--rt);outline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:10px max(5vw,16px)}
+nav b{font-weight:800;font-size:18px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:8px 2px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--rt)}
+</style>
+<nav><div class="wrap"><b>Divya</b><a href="#work">Work</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{position:relative;background:var(--bg);border-bottom:1px solid var(--line)}
+.hero .fig{position:relative;height:clamp(380px,62vh,600px)}
+.hero .fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{background:var(--panel);border:1.5px solid var(--ink);padding:24px 24px 20px;margin:16px;box-shadow:6px 6px 0 color-mix(in srgb,var(--con) 35%,transparent)}
+.legend h1{font-size:clamp(40px,5vw,56px)}
+.legend .role{font-size:18px;font-weight:600;margin:12px 0 10px}
+.legend p{color:var(--soft)}
+.key{list-style:none;padding:12px 0 0;margin:12px 0 0;border-top:1px solid var(--line);display:grid;gap:6px;font-size:14px}
+.key li{display:flex;align-items:center;gap:10px}
+.key i{flex:none;width:26px;height:10px;display:inline-block}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--rt);border-color:var(--rt);color:#fff}
+.btn:hover{transform:translate(-1px,-1px)}
+@media(min-width:900px){.legend{position:absolute;left:max(5vw,16px);top:50%;transform:translateY(-50%);width:400px;margin:0;z-index:2}.hero .fig{height:min(78vh,640px);min-height:560px}}
+</style>
+<header class="hero">
+  <div class="legend" id="legend">
+    <h1>Divya</h1>
+    <div class="role">Pipeline engineer and AI researcher</div>
+    <p>I keep cross-country oil pipelines safe and running at Indian Oil, and I study how teams of AI agents can stay accurate when they help with that work.</p>
+    <ul class="key" aria-label="Map key">
+      <li><i style="background:var(--rt);height:5px"></i>The pipeline route: my day job</li>
+      <li><i style="border-top:3px dashed var(--rt)"></i>The spur: my PhD research</li>
+      <li><i style="background:var(--sea)"></i>River crossings, drilled underneath</li>
+    </ul>
+    <div class="btns"><a class="btn main" href="#research">See my research</a><a class="btn" href="https://github.com/cloudivy">GitHub</a></div>
+  </div>
+  <div class="fig" role="img" aria-label="Survey map of a pipeline route with stations for control, corrosion protection, a river crossing, intrusion watch and a wind farm, plus a dashed spur to research"><svg id="map"></svg></div>
+</header>
+
+<style>
+.about{display:grid;gap:28px 56px}
+.about .lead{font-size:clamp(20px,2.2vw,24px);line-height:1.4;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:0;border-top:2px solid var(--ink)}
+.facts div{padding:14px 14px 14px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font-size:clamp(28px,3vw,36px);font-weight:800;line-height:1.1;white-space:nowrap}
+.facts span{color:var(--soft);font-size:14px}
+@media(min-width:860px){.about{grid-template-columns:1.2fr 1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2>Engineering on the ground, research at the desk</h2>
+    <p class="lead" style="margin-top:18px">I'm a Manager in the Pipelines Division of Indian Oil Corporation Limited (IOCL), based in Noida.</p>
+    <p>My work covers the full life of a pipeline: watching it from the control room, protecting it from corrosion, catching leaks and break-in attempts, inspecting it from the inside, and building new sections under rivers. I also look after station power systems and a 21 MW wind farm, where I use data to get more energy out of the same turbines.</p>
+    <p>Alongside this I'm a PhD scholar at BITS Pilani, Hyderabad Campus. My research asks a practical question: when several AI assistants pass work between them, how do we know their answers are still tied to real facts?</p>
+  </div>
+  <div class="facts">
+    <div><b>15+ yrs</b><span>in power and pipeline industry</span></div>
+    <div><b>2013</b><span>joined IOCL Pipelines</span></div>
+    <div><b>21 MW</b><span>wind farm I help run</span></div>
+    <div><b>2024</b><span>began PhD at BITS Pilani</span></div>
+  </div>
+</div></section>
+
+<style>
+#work{background:color-mix(in srgb,var(--sea) 55%,var(--bg))}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin-top:28px}
+.area{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:20px 0;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.area svg{width:52px;height:52px}
+.area p{margin:6px 0 0;color:var(--soft)}
+.area h3 small{font-weight:600;font-size:14px;color:var(--con)}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2>What I look after at IOCL</h2>
+  <div class="areas" id="areas"></div>
+</div></section>
+
+<style>
+.res{display:grid;gap:32px 56px;margin-top:28px}
+.res .q{font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1.2;border-left:5px solid var(--rt);padding-left:18px;margin-bottom:20px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps .n{width:34px;height:34px;border-radius:50%;border:2px solid var(--rt);color:var(--rt);display:grid;place-items:center;font-weight:800}
+.steps p{margin:0;color:var(--soft)}
+.flow{background:var(--panel);border:1.5px solid var(--ink);padding:20px}
+.flow .fig{min-height:300px;position:relative}
+.flow .fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.flow figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+@media(min-width:900px){.res{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="research"><div class="wrap">
+  <h2>Research: keeping AI agents honest</h2>
+  <div class="res">
+    <div>
+      <p class="q">When AI agents work as a team, do their answers stay tied to the facts, or slowly drift away?</p>
+      <p>Large language models can now work in small teams: one reads sensor data, one diagnoses a fault, one plans the repair. Each hand-off is a chance for the reasoning to wander. The result can read perfectly well and still not be based on the data or the rulebook. I call this <b>context drift</b>, and ordinary text-quality scores don't catch it.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><div><b>Measure it.</b><p>Simple checks on every answer: did the agent look up the knowledge base, cite the sensor readings and quote the right standard? Did each hand-off keep the facts intact?</p></div></li>
+        <li><span class="n">2</span><div><b>Test it on real benchmarks.</b><p>NASA's jet-engine wear data (C-MAPSS) and IBM Research's AssetOpsBench for industrial maintenance tasks.</p></div></li>
+        <li><span class="n">3</span><div><b>Prove it catches failure.</b><p>Deliberately break agents in controlled ways and check that the measures flag them.</p></div></li>
+        <li><span class="n">4</span><div><b>Then fix it.</b><p>Longer-term: agents that notice their own drift and correct course, linked to real plant systems.</p></div></li>
+      </ol>
+      <p style="margin-top:16px">Supervised by Dr. Manik Gupta, BITS Pilani Hyderabad. A journal paper for IEEE Transactions on Industrial Informatics is in revision.</p>
+    </div>
+    <figure class="flow" style="margin:0">
+      <div class="fig"><svg id="flow"></svg></div>
+      <figcaption>A drift check sits beside the agent team, comparing each answer with the knowledge base and the sensor data before it reaches an engineer.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<style>
+#projects{border-top:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:28px}
+.proj{background:var(--panel);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:8px}
+.proj .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:2px 10px;background:color-mix(in srgb,var(--con) 16%,transparent);color:var(--con)}
+.proj .tag.live{background:color-mix(in srgb,var(--rt) 14%,transparent);color:var(--rt)}
+.proj p{margin:0;color:var(--soft)}
+.proj .tech{font-size:14px;color:var(--ink);margin-top:auto;padding-top:8px}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>Selected projects</h2>
+  <div class="pgrid" id="pgrid"></div>
+</div></section>
+
+<style>
+#journey{background:var(--ink);color:var(--bg)}
+#journey h2{color:var(--bg)}
+.tl{position:relative;margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:4px;background:var(--rt)}
+.stop{position:relative;padding-top:34px}
+.stop::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--ink);border:4px solid var(--rt)}
+.stop b{display:block;font-size:26px;font-weight:800;white-space:nowrap}
+.stop span{display:block;font-weight:700;margin:4px 0}
+.stop p{margin:0;opacity:.8;font-size:15px}
+@media(max-width:600px){.tl::before{left:9px;right:auto;top:0;bottom:0;width:4px;height:auto}.stop{padding:0 0 0 40px}}
+</style>
+<section class="band" id="journey"><div class="wrap">
+  <h2>Journey so far</h2>
+  <div class="tl">
+    <div class="stop"><b>2010–2013</b><span>Engineer, Indiabulls Power Limited</span><p>Started my career in the power sector.</p></div>
+    <div class="stop"><b>Dec 2013</b><span>Joined IOCL Pipelines Division</span><p>From Senior Engineer to Manager across operations, integrity and projects.</p></div>
+    <div class="stop"><b>2024</b><span>PhD scholar, BITS Pilani Hyderabad</span><p>Research on reliable AI agents for industrial maintenance.</p></div>
+    <div class="stop"><b>Now</b><span>Bringing the two together</span><p>Using AI on real pipeline problems, with checks that engineers can trust.</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact{display:grid;gap:24px 56px;align-items:end}
+.contact p{font-size:18px}
+.links{display:grid;gap:0;border-top:2px solid var(--ink)}
+.links a,.links div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;min-height:44px}
+.links a:hover{color:var(--rt)}
+.links span{color:var(--soft);font-weight:400}
+footer{padding:20px max(5vw,16px);border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(min-width:860px){.contact{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Let's talk pipelines and AI</h2>
+    <p style="margin-top:16px">I'm open to research collaboration on industrial AI agents, pipeline integrity analytics and evaluation of AI systems in the field.</p>
+  </div>
+  <div class="links">
+    <a href="https://github.com/cloudivy">GitHub <span>github.com/cloudivy</span></a>
+    <div>Based in <span>Noida, India</span></div>
+    <div>Research home <span>BITS Pilani, Hyderabad</span></div>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 Divya. Views here are my own and not those of Indian Oil Corporation Limited.</div></footer>
+
+<script>
+{
+const areas=[
+ ['Control room monitoring','SCADA','Watching pressure, flow and pumps along the whole line from one control room, so problems are seen in minutes.','ctrl'],
+ ['Corrosion protection','Cathodic protection','A small, steady electric current stops buried steel pipe from rusting. I track the voltage readings (PSP) along the route and act when they slip.','cp'],
+ ['Leak and break-in watch','PIDWS / DAS','A fibre-optic cable laid beside the pipe works like a very long microphone. I analyse its alarms to separate real threats from noise.','fib'],
+ ['Inside inspection','ILI','Smart tools travel inside the pipe to find dents and metal loss before they become leaks.','ili'],
+ ['River crossings','HDD projects','Drilling the pipeline deep under rivers instead of digging through them, from design to completion.','hdd'],
+ ['Station power and wind','21 MW wind farm','Station electrical systems, and using generation data to get more energy from the wind farm.','wind']];
+const ico={
+ ctrl:'<rect x="6" y="10" width="40" height="26" rx="2" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/><path d="M11 30l8-9 7 5 8-11 7 6" fill="none" stroke="var(--rt)" stroke-width="2.5"/><path d="M20 42h12M26 36v6" stroke="var(--ink)" stroke-width="2"/>',
+ cp:'<rect x="4" y="30" width="44" height="10" rx="5" fill="var(--con)"/><path d="M26 6v22" stroke="var(--ink)" stroke-width="2"/><path d="M18 12h16v8H18z" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/><path d="M24 14l-2 4h4l-2 4" stroke="var(--rt)" stroke-width="2" fill="none"/>',
+ fib:'<rect x="4" y="34" width="44" height="8" rx="4" fill="var(--con)"/><path d="M4 26q6-8 12 0t12 0 12 0 8-3" fill="none" stroke="var(--rt)" stroke-width="2.5"/><circle cx="28" cy="12" r="5" fill="none" stroke="var(--ink)" stroke-width="2"/>',
+ ili:'<rect x="4" y="16" width="44" height="20" rx="10" fill="none" stroke="var(--con)" stroke-width="3"/><rect x="16" y="20" width="18" height="12" rx="6" fill="var(--rt)"/><circle cx="20" cy="26" r="2" fill="#fff"/>',
+ hdd:'<path d="M0 16h52" stroke="var(--ink)" stroke-width="2"/><path d="M14 16q12 12 24 0" fill="var(--sea)"/><path d="M4 16q22 40 44 0" fill="none" stroke="var(--rt)" stroke-width="3"/>',
+ wind:'<path d="M26 22v26" stroke="var(--ink)" stroke-width="3"/><path d="M26 22l-2-18 4 0zM26 22l15 10-2 3zM26 22l-15 10 2 3z" fill="var(--con)"/><circle cx="26" cy="22" r="3" fill="var(--rt)"/>'};
+document.getElementById('areas').innerHTML=areas.map(a=>`<div class="area"><svg viewBox="0 0 52 52" aria-hidden="true">${ico[a[3]]}</svg><div><h3>${a[0]} <small>${a[1]}</small></h3><p>${a[2]}</p></div></div>`).join('');
+
+const projects=[
+ ['Context drift lab','Research','Experiments that run a team of AI maintenance agents on engine-wear data and score how well each answer stays grounded in the facts.','Python · GPT-4o and local models · Streamlit'],
+ ['AssetOpsBench study','Research','Reproducing IBM Research\'s industrial-agent benchmark on local open models, then extending it with failure cases and self-correction.','Python · Ollama · agent tool calling'],
+ ['Pipeline theft detection','IOCL','Finds groups of fibre-optic alarms that cluster in place and time, and learns the patterns that point to break-in attempts.','DBSCAN clustering · LSTM networks'],
+ ['Automatic protection reports','IOCL, in progress','Turns quarterly corrosion-protection survey data into a draft review report. Every check is a fixed engineering rule; the AI only writes it up, and everything stays on the company network.','Rule engine · local LLM · MCP tools'],
+ ['Satellite route watch','IOCL, in progress','Using satellite images to spot digging, building or other activity along the pipeline corridor.','Satellite imagery · image analysis'],
+ ['AC interference simulator','Tool','Estimates the voltage that nearby power lines induce on a pipeline, with several lines at once.','Python package · Streamlit'],
+ ['Private document assistant','Tool','A search-and-answer assistant over several sets of documents that runs fully on a laptop, with no data leaving it.','FAISS · Ollama · automated tests']];
+document.getElementById('pgrid').innerHTML=projects.map(p=>`<article class="proj"><span class="tag${p[1]==='Research'?' live':''}">${p[1]}</span><h3>${p[0]}</h3><p>${p[2]}</p><div class="tech">${p[3]}</div></article>`).join('');
+
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v);
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const map=document.getElementById('map'),hero=document.querySelector('.hero'),legend=document.getElementById('legend');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const drawMap=()=>{
+  const W=map.clientWidth,H=map.clientHeight;if(!W||!H)return;
+  seed=7;
+  const over=innerWidth>=900;
+  const x0=over?legend.getBoundingClientRect().right-hero.getBoundingClientRect().left+40:24, x1=W-30;
+  const small=W<520;
+  let s='';
+  // contours
+  for(let k=0;k<14;k++){const base=H*(k+.5)/14,a=10+rnd()*18,f=.004+rnd()*.006,ph=rnd()*6;let d='';for(let x=0;x<=W+20;x+=20){const y=base+a*Math.sin(x*f+ph)+6*Math.sin(x*.017+k);d+=(x?'L':'M')+x+' '+y.toFixed(1)}s+=`<path d="${d}" fill="none" stroke="var(--con)" stroke-opacity="${k%4?0.22:0.45}" stroke-width="${k%4?1:1.6}"/>`}
+  // river
+  const rx=x0+(x1-x0)*.47;
+  s+=`<path d="M${rx-60} -10 C ${rx+40} ${H*.25}, ${rx-50} ${H*.55}, ${rx+20} ${H*.75} S ${rx+80} ${H+10}, ${rx+60} ${H+10}" fill="none" stroke="var(--sea)" stroke-width="${small?22:34}" stroke-linecap="round"/>`;
+  s+=`<path d="M${rx-60} -10 C ${rx+40} ${H*.25}, ${rx-50} ${H*.55}, ${rx+20} ${H*.75} S ${rx+80} ${H+10}, ${rx+60} ${H+10}" fill="none" stroke="var(--bg)" stroke-opacity=".5" stroke-width="2" stroke-dasharray="14 18"/>`;
+  // route
+  const ts=[0,.2,.47,.72,1];const yy=[.62,.5,.6,.47,.56];
+  const pts=ts.map((t,i)=>[x0+(x1-x0)*t,H*yy[i]]);
+  let rd=`M${pts[0][0]} ${pts[0][1]}`;for(let i=1;i<pts.length;i++){const [ax,ay]=pts[i-1],[bx,by]=pts[i],mx=(ax+bx)/2;rd+=` C ${mx} ${ay}, ${mx} ${by}, ${bx} ${by}`}
+  s+=`<path d="${rd}" fill="none" stroke="var(--bg)" stroke-width="11"/><path id="rt" d="${rd}" fill="none" stroke="var(--rt)" stroke-width="5" stroke-linecap="round"/>`;
+  // spur to research
+  const sp=pts[3],tgt=[sp[0]+(x1-sp[0])*.2,H*.16];
+  s+=`<path d="M${sp[0]} ${sp[1]} Q ${sp[0]-20} ${H*.3}, ${tgt[0]} ${tgt[1]}" fill="none" stroke="var(--rt)" stroke-width="3" stroke-dasharray="7 7"/>`;
+  s+=`<rect x="${tgt[0]-11}" y="${tgt[1]-11}" width="22" height="22" fill="var(--panel)" stroke="var(--rt)" stroke-width="3" transform="rotate(45 ${tgt[0]} ${tgt[1]})"/>`;
+  // wind turbines near last station
+  const wp=pts[4];
+  for(let i=0;i<3;i++){const tx=wp[0]-30-i*34,ty=wp[1]+60+(i%2)*18;if(ty>H-10)continue;s+=`<g><path d="M${tx} ${ty}v-46" stroke="var(--ink)" stroke-width="2.5"/><path d="M${tx} ${ty-46}l-2-24 4 0zM${tx} ${ty-46}l21 12-2 3zM${tx} ${ty-46}l-21 12 2 3z" fill="var(--con)"/><circle cx="${tx}" cy="${ty-46}" r="3" fill="var(--rt)"/><ellipse cx="${tx+10}" cy="${ty}" rx="12" ry="3" fill="var(--ink)" opacity=".15"/></g>`}
+  // stations
+  const labels=['Control room','Corrosion protection','River crossing','Intrusion watch','Wind farm'];
+  pts.forEach((p,i)=>{s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${i===0?11:9}" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/><circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="var(--rt)"/>`});
+  const fs=small?13:15;
+  pts.forEach((p,i)=>{if(small&&i%2)return;const up=i%2===0;const anchor=i===0?'start':i===4?'end':'middle';const dx=i===0?-6:i===4?8:0;s+=`<text x="${p[0]+dx}" y="${p[1]+(up?-22:32)}" text-anchor="${anchor}" font-size="${fs}" font-weight="700" fill="var(--ink)">${labels[i]}</text>`});
+  s+=`<text x="${tgt[0]+22}" y="${tgt[1]+5}" font-size="${fs}" font-weight="800" fill="var(--rt)">${small?'Research':'PhD research, BITS Pilani'}</text>`;
+  // north arrow + scale
+  s+=`<g transform="translate(${W-44} 40)"><path d="M0 -18 L8 10 L0 4 L-8 10Z" fill="var(--ink)"/><text y="28" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">N</text></g>`;
+  if(!reduce)s+=`<circle r="7" fill="var(--rt)" stroke="var(--panel)" stroke-width="3"><animateMotion dur="14s" repeatCount="indefinite" rotate="auto"><mpath href="#rt"/></animateMotion></circle>`;
+  map.innerHTML=s;
+};
+const mo=new ResizeObserver(drawMap);mo.observe(map);
+
+const flow=document.getElementById('flow');
+const drawFlow=()=>{
+  const W=flow.clientWidth,H=flow.clientHeight;if(!W||!H)return;
+  const n=['Sensor agent','Diagnosis agent','Planning agent'];
+  const bw=Math.min(150,(W-40)/3.4),bh=46,gap=(W-bw*3)/2,y=H*.18;
+  let s='';
+  n.forEach((t,i)=>{const x=i*(bw+gap);s+=`<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/><text x="${x+bw/2}" y="${y+bh/2+5}" text-anchor="middle" font-size="${W<420?13:14}" font-weight="700" fill="var(--ink)">${W<420?t.split(' ')[0]:t}</text>`;if(i<2)s+=`<path d="M${x+bw+4} ${y+bh/2}H${x+bw+gap-8}" stroke="var(--ink)" stroke-width="2"/><path d="M${x+bw+gap-8} ${y+bh/2-5}l7 5-7 5z" fill="var(--ink)"/>`});
+  const cy=H*.62,ch=54;
+  s+=`<rect x="0" y="${cy}" width="${W}" height="${ch}" fill="color-mix(in srgb,var(--rt) 12%,transparent)" stroke="var(--rt)" stroke-width="2"/><text x="${W/2}" y="${cy+ch/2+5}" text-anchor="middle" font-size="15" font-weight="800" fill="var(--rt)">Drift check: grounded in facts?</text>`;
+  n.forEach((t,i)=>{const x=i*(bw+gap)+bw/2;s+=`<path d="M${x} ${y+bh+4}V${cy-4}" stroke="var(--rt)" stroke-width="2" stroke-dasharray="5 5"/>`});
+  const ky=H*.92;
+  s+=`<text x="0" y="${ky}" font-size="14" fill="var(--soft)">Knowledge base + sensor data</text><path d="M${W*.5} ${cy+ch+4}V${ky-18}" stroke="var(--con)" stroke-width="2"/>`;
+  flow.innerHTML=s;
+};
+const fo=new ResizeObserver(drawFlow);fo.observe(flow);
+}
+</script>
+</body>
+</html>
