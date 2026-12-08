@@ -100,6 +100,7 @@ async function viewHome(v) {
   const [sc, idx] = await Promise.all([load("scenarios", "data/scenarios.json"), load("index", "data/runs/index.json")]);
   const g = groupBy(sc, s => s.group);
   const real = idx.filter(r => !r.scripted);
+  idx.splice(0, idx.length, ...real);
   v.innerHTML = `
   <p class="kicker">AssetOpsBench · open observatory</p>
   <h1>See inside every AI agent run on IBM's industrial maintenance benchmark</h1>
@@ -114,7 +115,8 @@ async function viewHome(v) {
    ${kpi(idx.length, "runs published")}
    ${kpi(real.reduce((a, r) => a + r.n_records, 0), "real-model trajectories")}
   </div>
-  ${real.length ? "" : `<div class="note">So far only the pipeline test run (a rule-based stand-in, not an AI model) is published. Real model runs appear here after they are run in the live app and exported.</div>`}
+  ${real.length ? "" : `<div class="note">No model runs are published yet. Everything on this site except runs is already real: IBM's 141 scenarios and IBM's released data.
+   Runs appear here when a real model (for example Llama 3.1 8B on a Mac, or Llama 3.3 70B on Groq) has been run, judged and published from the app.</div>`}
   <div class="grid2">
    ${panel("h_groups", "The 141 scenarios by group", "Single-agent groups need one specialist; multi-agent questions need agents to work together.", 280)}
    <div class="panel"><h3>How it works</h3>
@@ -137,7 +139,7 @@ async function viewHome(v) {
 }
 
 function runCards(list) {
-  if (!list.length) return `<p class="muted">No runs yet.</p>`;
+  if (!list.length) return `<p class="muted">No real model runs published yet.</p>`;
   return `<div class="cardgrid">${list.map(r => `
    <a class="runcard" href="#/run/${encodeURIComponent(r.run_id)}">
     <div class="id">${esc(r.run_id)}</div>

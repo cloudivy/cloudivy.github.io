@@ -1,1 +1,1 @@
-[{"run_id": "demo_scripted_pipeline_check", "created": "2026-11-26T15:42:42", "models": ["scripted"], "archs": ["single_domain", "agents_as_tool", "plan_execute"], "tool_mode": "native", "trials": 2, "n_records": 66, "n_scenarios": 11, "judged": true, "accomplished_pct": 81.8, "scripted": true, "note": ""}]
+[]
