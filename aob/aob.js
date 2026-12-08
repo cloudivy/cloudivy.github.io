@@ -156,7 +156,7 @@ async function viewScenarios(v) {
   const sc = await load("scenarios", "data/scenarios.json");
   const groups = uniq(sc.map(s => s.group)), cats = uniq(sc.map(s => s.category).filter(Boolean)).sort();
   v.innerHTML = `<h1>Scenarios</h1>
-   <p class="lede">IBM's 141 expert-written questions. Each has an <b>expected answer</b> (what a good answer must contain), which the judge uses for marking. Click a row for details and every run that tried it.</p>
+   <p class="lede">IBM's 141 expert-written questions, unchanged from IBM's GitHub. Each has an <b>expected answer</b> (what a good answer must contain), which the judge uses for marking. Click a row for details and every run that tried it.</p>
    <div class="filters">
     <label>Search<input type="search" id="q" placeholder="e.g. Chiller 6, forecast, work order"></label>
     <label>Group<select id="fg"><option value="">All</option>${groups.map(g => `<option>${esc(g)}</option>`).join("")}</select></label>
@@ -210,6 +210,8 @@ async function viewData(v) {
   v.innerHTML = `<h1>Data the agents use</h1>
    <p class="lede">IBM's released data: chiller sensor readings, ${fmt(wo.rows, 0)} work orders over 11 years, ${fmt(d.events.rows, 0)} maintenance events, ${fmt(d.alerts.rows, 0)} alerts,
    ${fmt(d.anomalies.rows, 0)} anomaly flags, ${d.failure_codes.rows} failure codes and the failure-mode catalogue. Sensor charts are averaged to make the page light.</p>
+   <div class="note" style="background:var(--accent-soft);color:var(--accent)">✔ Verified real: all 36 data, scenario and model files used here are byte-for-byte identical to files in IBM's
+   <a href="https://github.com/IBM/AssetOpsBench">IBM/AssetOpsBench</a> GitHub history (checked 8 December 2026 by comparing file fingerprints). Nothing is generated or edited.</div>
    <h2>Sensor readings (IoT)</h2>
    <div class="filters">
     <label>Asset<select id="as">${assets.map(a => `<option>${esc(a)}</option>`).join("")}</select></label>
